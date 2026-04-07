@@ -1,0 +1,1 @@
+export { CabinetPropertiesPanel } from "./CabinetPropertiesPanel";

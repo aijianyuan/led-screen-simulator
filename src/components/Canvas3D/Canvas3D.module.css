@@ -1,0 +1,52 @@
+.canvas3DContainer {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+  background: #0a0a0f;
+}
+
+.canvas3D {
+  width: 100%;
+  height: 100%;
+}
+
+.info {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: rgba(0, 0, 0, 0.75);
+  color: white;
+  padding: 16px;
+  border-radius: 8px;
+  font-size: 12px;
+  max-width: 280px;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  z-index: 1000;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.info h3 {
+  margin: 0 0 12px 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #f3f4f6;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding-bottom: 8px;
+}
+
+.info ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.info li {
+  margin: 6px 0;
+  line-height: 1.5;
+  color: #d1d5db;
+}
+
+.info li strong {
+  color: #93c5fd;
+  font-weight: 500;
+}
