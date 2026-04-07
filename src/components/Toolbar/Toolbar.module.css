@@ -2,36 +2,45 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 12px 24px;
+  padding: 6px 12px;
   background: #0f3460;
   border-bottom: 1px solid rgba(255, 255, 255, 0.1);
   color: white;
+  min-width: 0;
+  overflow: hidden;
 }
 
 .left h1 {
   margin: 0;
-  font-size: 18px;
+  font-size: 14px;
   font-weight: 600;
+  white-space: nowrap;
 }
 
 .center {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 4px;
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  justify-content: center;
 }
 
 .btn {
   display: flex;
   align-items: center;
-  gap: 6px;
-  padding: 8px 16px;
+  gap: 4px;
+  padding: 5px 8px;
   background: rgba(255, 255, 255, 0.1);
   border: none;
-  border-radius: 6px;
+  border-radius: 5px;
   color: white;
   cursor: pointer;
-  font-size: 14px;
+  font-size: 12px;
   transition: background 0.2s;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .btn:hover:not(:disabled) {
@@ -54,14 +63,16 @@
 
 .divider {
   width: 1px;
-  height: 24px;
+  height: 18px;
   background: rgba(255, 255, 255, 0.2);
-  margin: 0 8px;
+  margin: 0 2px;
+  flex-shrink: 0;
 }
 
 .right {
-  font-size: 14px;
+  font-size: 12px;
   color: rgba(255, 255, 255, 0.6);
+  flex-shrink: 0;
 }
 
 .statsContainer {
